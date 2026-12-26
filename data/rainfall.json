@@ -1,6 +1,10 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "rainfall_in": 0
+    },
+    {
       "date": "2026-12-25",
       "rainfall_in": 0
     },
@@ -115,13 +119,9 @@
     {
       "date": "2026-11-27",
       "rainfall_in": 0
-    },
-    {
-      "date": "2026-11-26",
-      "rainfall_in": 0
     }
   ],
-  "updatedAt": "2026-12-25T15:02:04.178Z",
+  "updatedAt": "2026-12-26T14:24:18.827Z",
   "timezone": "America/Chicago",
   "source": "github-actions:refresh-rainfall"
 }
